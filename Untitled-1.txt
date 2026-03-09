@@ -1,0 +1,35 @@
+// Initialize counters
+length <- 0
+words <- 1          // Start with 1 word, assuming sentence has at least one word
+vowels <- 0
+
+// Read the first character
+read char
+
+while char != '.' do
+
+    // Count the character
+    length <- length + 1
+
+    // Check for space to count words
+    if char = ' ' then
+        words <- words + 1
+    end if
+
+    // Check for vowels (both uppercase and lowercase)
+    if char = 'a' or char = 'e' or char = 'i' or char = 'o' or char = 'u'
+       or char = 'A' or char = 'E' or char = 'I' or char = 'O' or char = 'U' then
+        vowels <- vowels + 1
+    end if
+
+    // Read next character
+    read char
+end while
+
+// Count the final point character in the length
+length <- length + 1
+
+// Display results
+print "Length of sentence: ", length
+print "Number of words: ", words
+print "Number of vowels: ", vowels
